@@ -50,7 +50,7 @@ This app uses OpenAI's embedding and chat models. You'll need an API key with ac
 5. **Copy it immediately** — OpenAI only shows it once
 
 **Step 2 — Add billing credits:**
-1. Go to [platform.openai.com/settings/billing](https://platform.openai.com/settings/billing)
+1. Go to [platform.openai.com/settings/billing](https://platform.openai.com/settings/organization/billing/overview)
 2. Add a payment method
 3. Add a minimum of **$5 in credits** (required to activate API access)
 4. Optionally set a monthly spending limit of $5 to avoid surprises
