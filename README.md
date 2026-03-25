@@ -292,7 +292,7 @@ Once you have it running, try these experiments to deepen your understanding:
 ## Companion Article
 
 This repo accompanies the guide published in **Data Engineer Things**:  
-**[RAG Is a Data Engineering Problem](https://medium.com/data-engineer-things/rag-is-a-data-engineering-problem-cd2cd4b18f53)**
+**[RAG Is a Data Engineering Problem](https://medium.com/data-engineer-things/rag-is-a-data-engineering-problem-heres-how-to-build-on-5013fa2931d1)**
 
 Read it first, then come here to build.
 
